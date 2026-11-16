@@ -131,6 +131,14 @@ permalink: /writing/
 
 <h1>Criticism/Reviews</h1>
 
+<a href="https://www.archpaper.com/2026/11/walker-art-center-design-triennial-beyond-materialism/">
+<div class="object">
+        <div class="term">November 2026</div>
+        <div class="writing-title">Walker Art Center’s inaugural Design Triennial, curated by Joseph Grima, considers design beyond materialism</div>
+        <div class="school">The Architect's Newspaper</div>
+</div>
+</a>
+
 <a href="https://www.archpaper.com/2026/04/recent-exhibitions-publications-design-pedagogy/">
 <div class="object">
         <div class="term">April 2026</div>

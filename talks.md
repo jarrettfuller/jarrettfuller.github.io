@@ -14,6 +14,15 @@ permalink: about/talks
 <main class="archive-preview">
 
 <div class="object">
+        <div class="term">November 13, 2026</div>
+        <div class="press-title">
+Drawing is Thinking: A Discussion on the Enduring Role of Human Creativity<br>
+Panel discussion with David Einchenberger, Lauren Griffin, George Hage. Moderated by Mike Rosado</div>
+        <div class="school">Creative Mornings Raleigh</div>
+        <div class="term">Panel</div>
+</div>
+
+<div class="object">
         <div class="term">October 23, 2026</div>
         <div class="press-title">
 Publishing Creates Publics</div>
