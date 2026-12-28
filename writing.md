@@ -352,11 +352,27 @@ permalink: /writing/
 
 <h1>Opinion</h1>
 
+<a href="https://www.fastcompany.com/91659612/best-design-books">
+<div class="object">
+        <div class="term">December 2026</div>
+        <div class="writing-title">The Best Design Books of 2026</div>
+        <div class="school">Fast Company</div>
+</div>
+</a>
+
 <a href="https://readymag.com/readymag/unlearned/jarretfuller/">
 <div class="object">
         <div class="term">March 2026</div>
         <div class="writing-title">I Thought I Knew What Design Was</div>
         <div class="school">Readymag</div>
+</div>
+</a>
+
+<a href="https://www.fastcompany.com/91461267/the-best-design-books-of-2025">
+<div class="object">
+        <div class="term">December 2025</div>
+        <div class="writing-title">The Best Design Books of 2025</div>
+        <div class="school">Fast Company</div>
 </div>
 </a>
         

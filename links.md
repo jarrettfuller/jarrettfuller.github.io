@@ -6,6 +6,8 @@ permalink: /links
 
 #### LATEST
 
+* [12/28 — *These are the best design books of 2026* for *Fast Company*](https://www.fastcompany.com/91659612/best-design-books)
+
 * [11/16 — *Walker Art Center’s inaugural Design Triennial, curated by Joseph Grima, considers design beyond materialism* for *The Architect's Newspaper*](https://www.archpaper.com/2026/11/walker-art-center-design-triennial-beyond-materialism/)
 
 * [8/6 — *Design is on its deathbead. Long live design!* for *Fast Company*](https://www.fastcompany.com/91582682/design-is-on-its-deathbed-long-live-design)
