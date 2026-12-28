@@ -32,7 +32,7 @@ permalink: /writing/
     <h3>Where Must Design Go Next? (Oro Editions, 2023)</h3>
     <p>A collection of roundtable conversations with the faculty of the Institute of Design (ID) at Illinois Tech about the future of design pedagogy, practice, and theory. This book is published jointly by Oro Editions and ID and results from my work as the 2022-23 Latham Fellow at ID.</p>
 
-    <p><a href="https://jarrettfuller.store/products/where-must-design-go-next>Buy the book here.</a></p>
+    <p><a href="https://jarrettfuller.store/products/where-must-design-go-next">Buy the book here.</a></p>
 </div>
 
 </div>

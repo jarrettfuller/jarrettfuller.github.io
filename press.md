@@ -11,6 +11,16 @@ permalink: about/press
 
 <main class="archive-preview">
 
+<a href="https://hoosiertypeco.substack.com/p/book-review-graphic-designers-after">
+<div class="object">
+        <div class="term">October 2026</div>
+        <div class="press-title">
+Book Review: Graphic Designers After Graphic Design</div>
+        <div class="school">Hoosier Type Co.</div>
+        <div class="term">Book Review</div>
+</div>
+</a>
+
 <a href="https://design-notes.show/#graphic-designers-after-graphic-design">
 <div class="object">
         <div class="term">October 2026</div>

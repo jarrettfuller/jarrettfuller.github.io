@@ -47,6 +47,24 @@ permalink: /editing/
 
 </div>
 
+<div id="playlist-container">
+
+
+<div class="playlist-cover">
+      <a href="https://www.setmargins.press/books/design-subject-to-change/">
+              <figure>
+          <img src="https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51RJp28qSmL._SL1000_.jpg">
+                  <figcaption>
+          <h1>Design Subject to Change (Set Margins, 2027)</h1>
+        <h2>Liam Spradlin</h2>
+                      </figcaption>
+                    </figure>
+          </a>
+    </div>
+        
+
+</div>
+
 
 <main class="archive-preview">
 
